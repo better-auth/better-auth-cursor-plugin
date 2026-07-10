@@ -1,0 +1,3 @@
+[submodule "better-auth-skills"]
+	path = better-auth-skills
+	url = https://github.com/better-auth/skills.git

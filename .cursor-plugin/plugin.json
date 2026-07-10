@@ -1,0 +1,25 @@
+{
+  "name": "better-auth",
+  "displayName": "Better Auth",
+  "version": "0.1.0",
+  "description": "Skills and commands for scaffolding, configuring, and extending Better Auth in TypeScript apps.",
+  "author": {
+    "name": "Better Auth",
+    "email": "support@better-auth.com"
+  },
+  "homepage": "https://www.better-auth.com",
+  "repository": "https://github.com/ping-maxwell/better-auth-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "better-auth",
+    "authentication",
+    "auth",
+    "typescript",
+    "oauth",
+    "2fa",
+    "organization"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./better-auth-skills/better-auth",
+  "commands": "./better-auth-skills/better-auth/commands"
+}

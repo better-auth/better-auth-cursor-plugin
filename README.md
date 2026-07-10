@@ -1,34 +1,52 @@
-# Cursor plugin template
+# Better Auth Cursor Plugin
 
-Build and publish Cursor Marketplace plugins from a single repo.
+Cursor Marketplace plugin that packages [Better Auth](https://www.better-auth.com) agent skills and commands.
 
-Two starter plugins are included:
+Skills are pulled from the official [`better-auth/skills`](https://github.com/better-auth/skills/tree/main/better-auth/) repository via a git submodule.
 
-- **starter-simple**: rules and skills only
-- **starter-advanced**: rules, skills, agents, commands, hooks, MCP, and scripts
+## What's included
 
-## Getting started
+| Component | Source |
+| --- | --- |
+| Skills | `better-auth-skills/better-auth/` (`create-auth`, `best-practices`, `emailAndPassword`, `organization`, `twoFactor`) |
+| Commands | `better-auth-skills/better-auth/commands/` (`explain-error`, `providers`) |
 
-[Use this template](https://github.com/cursor/plugin-template/generate) to create a new repository, then customize:
+## Setup
 
-1. `.cursor-plugin/marketplace.json`: set marketplace `name`, `owner`, and `metadata`.
-2. `plugins/*/.cursor-plugin/plugin.json`: set `name` (lowercase kebab-case), `displayName`, `author`, `description`, `keywords`, `license`, and `version`.
-3. Replace placeholder rules, skills, agents, commands, hooks, scripts, and logos.
+Clone with submodules:
 
-To add more plugins, see `docs/add-a-plugin.md`.
+```bash
+git clone --recurse-submodules https://github.com/better-auth/better-auth-cursor-plugin.git
+```
 
-## Single plugin vs multi-plugin
+Or if you already cloned:
 
-This template defaults to **multi-plugin** (multiple plugins in one repo).
+```bash
+git submodule update --init --recursive
+```
 
-For a **single plugin**, move your plugin folder contents to the repository root, keep one `.cursor-plugin/plugin.json`, and remove `.cursor-plugin/marketplace.json`.
+## Update skills
 
-## Submission checklist
+Pull the latest Better Auth skills:
 
-- Each plugin has a valid `.cursor-plugin/plugin.json`.
-- Plugin names are unique, lowercase, and kebab-case.
-- `.cursor-plugin/marketplace.json` entries map to real plugin folders.
-- All frontmatter metadata is present in rule, skill, agent, and command files.
-- Logos are committed and referenced with relative paths.
-- `node scripts/validate-template.mjs` passes.
-- Repository link is ready for submission to the Cursor team (Slack or `kniparko@anysphere.com`).
+```bash
+git submodule update --remote better-auth-skills
+```
+
+## Validate
+
+```bash
+node scripts/validate-plugin.mjs
+```
+
+## Publish
+
+1. Ensure `node scripts/validate-plugin.mjs` passes.
+2. Push this repository publicly.
+3. Submit at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
+
+See the [Cursor plugins reference](https://cursor.com/docs/reference/plugins) for manifest and component rules.
+
+## License
+
+MIT
