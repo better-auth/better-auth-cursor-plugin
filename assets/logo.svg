@@ -1,3 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
-    <path fill="#fff" d="M200 0h200v300H200V200h100V100H200zM0 0h100v100h100v100H100v100H0z" />
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+    <rect width="500" height="500" fill="#fff" />
+    <g transform="translate(50 100)">
+        <path fill="#000" fill-rule="evenodd" d="M0 150v150h100V200h100v100h200V0H200v100H100V0H0zm300 0v50H200V100h100z" />
+    </g>
 </svg>
