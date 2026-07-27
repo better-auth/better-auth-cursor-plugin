@@ -322,13 +322,6 @@ async function main() {
     addError('"description" in plugin.json is required.');
   }
 
-  const submodulePath = path.join(repoRoot, "better-auth-skills", "better-auth");
-  if (!(await pathExists(submodulePath))) {
-    addError(
-      'Git submodule "better-auth-skills" is missing. Run: git submodule update --init --recursive'
-    );
-  }
-
   const manifestFields = ["logo", "rules", "skills", "agents", "commands", "hooks", "mcpServers"];
   for (const field of manifestFields) {
     const values = extractPathValues(pluginManifest[field]);
