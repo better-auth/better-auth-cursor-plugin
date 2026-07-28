@@ -19,7 +19,5 @@
     "2fa",
     "organization"
   ],
-  "logo": "assets/logo.svg",
-  "skills": "./better-auth-skills/better-auth",
-  "commands": "./better-auth-skills/better-auth/commands"
+  "logo": "assets/logo.svg"
 }

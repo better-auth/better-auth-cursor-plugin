@@ -2,36 +2,24 @@
 
 Cursor Marketplace plugin that packages [Better Auth](https://www.better-auth.com) agent skills and commands.
 
-Skills are pulled from the official [`better-auth/skills`](https://github.com/better-auth/skills/tree/main/better-auth/) repository via a git submodule.
+Skills are vendored from the official [`better-auth/skills`](https://github.com/better-auth/skills/tree/main/better-auth/) repository.
 
 ## What's included
 
 | Component | Source |
 | --- | --- |
-| Skills | `better-auth-skills/better-auth/` (`create-auth`, `best-practices`, `emailAndPassword`, `organization`, `twoFactor`) |
-| Commands | `better-auth-skills/better-auth/commands/` (`explain-error`, `providers`) |
+| Skills | `skills/` (`create-auth`, `best-practices`, `emailAndPassword`, `organization`, `twoFactor`) |
+| Commands | `commands/` (`explain-error`, `providers`) |
 
 ## Setup
 
-Clone with submodules:
-
 ```bash
-git clone --recurse-submodules https://github.com/better-auth/better-auth-cursor-plugin.git
-```
-
-Or if you already cloned:
-
-```bash
-git submodule update --init --recursive
+git clone https://github.com/better-auth/better-auth-cursor-plugin.git
 ```
 
 ## Update skills
 
-Pull the latest Better Auth skills:
-
-```bash
-git submodule update --remote better-auth-skills
-```
+Copy the latest skill and command files from [`better-auth/skills`](https://github.com/better-auth/skills/tree/main/better-auth/) into `skills/` and `commands/`.
 
 ## Validate
 
