@@ -39,14 +39,6 @@ git submodule update --remote better-auth-skills
 node scripts/validate-plugin.mjs
 ```
 
-## Publish
-
-1. Ensure `node scripts/validate-plugin.mjs` passes.
-2. Push this repository publicly.
-3. Submit at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
-
-See the [Cursor plugins reference](https://cursor.com/docs/reference/plugins) for manifest and component rules.
-
 ## License
 
 MIT
